@@ -1,6 +1,6 @@
 ### YAFL is a language.
-### It's yet another functional language.
-### This is my ideal language and runtime realised.
+It's yet another functional language.
+This is my ideal language and runtime realised.
 
 ***
 
