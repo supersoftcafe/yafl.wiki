@@ -1,3 +1,5 @@
+# On the type system
+
 Rust claims to not support overloading, but through traits it does exactly that.
 Rust claims to not support implementation through inheritance, but object traits with default function implementations do exactly that.
 Object traits take the place of implementing interfaces in other languages, taking the action closer to where it is used.
