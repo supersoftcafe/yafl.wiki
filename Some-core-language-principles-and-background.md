@@ -19,8 +19,6 @@ In Python there is inheritance for functionality, but also there is the idea of 
 
 ***
 
-I want strong typing, but with the flexibility offered by Python. Rust and Haskell come closest to this by describing a generic constraint in terms of the functions that can fulfil it, the trait in Rust or class in Haskell, but Rust then muddies the waters by overusing the keyword trait.
-Maybe we can have that happy medium.
-
+I want strong typing, but with the flexibility offered by Python. Rust and Haskell come closest to this by describing a generic constraint in terms of the functions that can fulfil it, the trait in Rust or class in Haskell, but Rust then muddies the waters by overusing the keyword trait. Maybe we can have that happy medium. Let's have the traits (class in Haskell) of Rust and the interfaces of Java/C#, to keep these ideas separate. Add in the excessively aggressive type inference of Haskell and we're getting closer to my ideal.
 
 
