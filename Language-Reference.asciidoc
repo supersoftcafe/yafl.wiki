@@ -1,5 +1,5 @@
-+
-+Module Test
+'''
+Module Test
 
 # Import modules so that you don't have to refer to members using their fully qualified names.
 import System
@@ -20,3 +20,4 @@ fun usOnlyIf(a) => onlyIf(whatIf(), timeConsumingTrueResult + 2, timeConsumingFa
 let number: System::Int32 = 200
 
 #
+'''
