@@ -1,11 +1,11 @@
-'''
-Module Test
-
-# Import modules so that you don't have to refer to members using their fully qualified names.
-import System
-
-# Types of values are inferred from context.
-let value = 27
++
++Module Test
++
++# Import modules so that you don't have to refer to members using their fully qualified names.
++import System
++
++# Types of values are inferred from context.
++let value = 27
 
 # Parameters and return types are inferred from context.
 fun addTwenty(n) => n + 20
@@ -20,4 +20,3 @@ fun usOnlyIf(a) => onlyIf(whatIf(), timeConsumingTrueResult + 2, timeConsumingFa
 let number: System::Int32 = 200
 
 #
-'''
