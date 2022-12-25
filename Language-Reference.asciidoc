@@ -1,5 +1,5 @@
-
-Module Test
++
++Module Test
 
 # Import modules so that you don't have to refer to members using their fully qualified names.
 import System
